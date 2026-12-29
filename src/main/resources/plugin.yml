@@ -1,0 +1,14 @@
+name: KuzyaDuel
+version: 1.0.0
+main: ru.kuzya.duel.KuzyaDuel
+api-version: '1.21'
+description: Дуэли 1 на 1 со ставками
+softdepend: [KuzyaShop]
+commands:
+  duel:
+    description: "Вызвать игрока на дуэль"
+    aliases: [дуэль]
+    usage: "/duel <ник>"
+permissions:
+  duel.admin:
+    default: op
