@@ -1,0 +1,31 @@
+# Сколько дуэлей может идти одновременно (каждая — своя копия арены)
+max-duels: 8
+# Максимальная длительность боя в секундах (потом ничья, ставки возвращаются)
+max-seconds: 300
+
+# Режим = арена + набор снаряжения.
+# template — имя ПАПКИ мира-образца арены в корне сервера (построй арену в отдельном мире и положи папку рядом с world).
+# Для каждой дуэли сервер копирует эту папку, играет в копии и потом удаляет копию. Образец не портится.
+# Точки появления: встань в мире-образце на место 1-го игрока и напиши /duel setspawn <режим> 1, затем для 2-го — ... 2
+modes:
+  classic:
+    name: "Классика"
+    icon: IRON_SWORD
+    template: duel_classic_template
+    environment: NORMAL
+    kit:
+      - IRON_HELMET
+      - IRON_CHESTPLATE
+      - IRON_LEGGINGS
+      - IRON_BOOTS
+      - IRON_SWORD
+      - COOKED_BEEF:16
+  snowballs:
+    name: "Новогодние снежки"
+    icon: SNOWBALL
+    template: duel_snow_template
+    environment: NORMAL
+    snowballs: true        # снежки наносят урон
+    snowball-damage: 2.0   # 2.0 = одно сердце
+    kit:
+      - SNOWBALL:16
